@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3001/api";
+const API_URL = "https://student-api-bwif.onrender.com/api";
 
 export const loginUser = async (credentials) => {
     const response = await fetch(`${API_URL}/auth/login`, {
